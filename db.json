@@ -1,0 +1,20 @@
+{
+    "shipments": [
+      {
+        "id": 1,
+        "customer": "Amazon",
+        "status": "In Transit",
+        "origin": "Delhi",
+        "destination": "Mumbai",
+        "revenue": 1200
+      },
+      {
+        "id": 2,
+        "customer": "Flipkart",
+        "status": "Delivered",
+        "origin": "Noida",
+        "destination": "Pune",
+        "revenue": 800
+      }
+    ]
+  }
